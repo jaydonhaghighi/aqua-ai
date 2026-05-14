@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.aqua/
+.DS_Store

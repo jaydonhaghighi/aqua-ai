@@ -1,0 +1,24 @@
+{
+  "name": "aqua-ai",
+  "version": "0.1.0",
+  "description": "An animated ASCII aquarium CLI powered by local Codex token usage.",
+  "private": true,
+  "bin": {
+    "aqua": "dist/index.js",
+    "aquarium": "dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "test": "node --import tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "terminal-kit": "^3.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^6.0.3"
+  }
+}
